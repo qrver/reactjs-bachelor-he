@@ -1,6 +1,7 @@
 import { Router } from "express";
 import { z } from "zod";
 
+import { log } from "node:console";
 import { authorizeRequest } from "../auth.js";
 import { IGetAllNotesOptions, Notes } from "../database";
 

@@ -27,7 +27,10 @@ export class Notes {
     userId: string,
     { page, pageSize, searchString }: IGetAllNotesOptions = {},
   ): IGetAllNotesResult {
-    let list = Object.values(database.data);
+    database.read();
+    let list = Object.values(database.data).filter(
+      (el) => el.userId === userId
+    );
     let pageCount = 1;
 
     if (searchString) {

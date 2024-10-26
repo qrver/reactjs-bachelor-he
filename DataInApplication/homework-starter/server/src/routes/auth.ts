@@ -1,8 +1,9 @@
-import { Router } from "express";
+import { Router, response } from "express";
 import { z } from "zod";
 
 import { authorizeResponse, unauthorizeResponse } from "../auth.js";
 import { IUser, Users, Passwords } from "../database";
+import { log } from "node:console";
 
 export const authRouter = Router();
 

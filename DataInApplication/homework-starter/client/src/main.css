@@ -15,6 +15,11 @@
   --error: #ff7070;
 }
 
+body {
+  background: url("./assets/note.svg") space;
+  background-size: 24px
+}
+
 body,
 p {
   margin: 0;

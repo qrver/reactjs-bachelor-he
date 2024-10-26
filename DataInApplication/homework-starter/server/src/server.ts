@@ -12,7 +12,7 @@ server.listen(4000, () => {
   console.log('Server started on port 4000');
 });
 
-server.use(json(), cookieParser(), cors(), sleep([400, 1500]));
+server.use(json(), cookieParser(), cors({ credentials: true, origin: 'http://localhost:5173' }), sleep([400, 1500]));
 
 server.use('/users', usersRouter);
 

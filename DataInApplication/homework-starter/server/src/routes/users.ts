@@ -1,5 +1,6 @@
 import { Router } from "express";
 
+import { log } from "node:console";
 import { authorizeRequest } from "../auth.js";
 import { Users } from "../database";
 

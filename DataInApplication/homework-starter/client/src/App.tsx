@@ -1,10 +1,13 @@
 import "./App.css";
 import { AuthForm } from "./components/AuthForm";
+import { UserView } from "./components/UserView";
+
+const isAuth = localStorage.getItem('isAuth')
 
 function App() {
   return (
     <div className="app">
-      <AuthForm />
+      {isAuth ? <UserView /> : <AuthForm />}
     </div>
   );
 }

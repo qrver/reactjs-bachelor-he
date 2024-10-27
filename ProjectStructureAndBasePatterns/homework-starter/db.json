@@ -4,29 +4,85 @@
       "id": "1",
       "name": "Mama's Kitchen",
       "description": "American, 4.7 stars",
-      "raiting": 4,
-      "url": "/mamas-kitchen.png"
+      "url": "/mamas-kitchen.png",
+      "rating": 4
     },
     {
       "id": "2",
       "name": "The Burger Joint",
       "description": "American, 4.6 stars",
-      "raiting": 4,
-      "url": "/burger-joint.png"
+      "url": "/burger-joint.png",
+      "rating": 3
     },
     {
       "id": "3",
       "name": "Pasta Express",
       "description": "American, 4.5 stars",
-      "raiting": 4,
-      "url": "/pasta-express.png"
+      "url": "/pasta-express.png",
+      "rating": 3
     },
     {
       "id": "4",
       "name": "Taco Fiesta",
       "description": "American, 4.8 stars",
-      "raiting": 4,
-      "url": "/taco-fiesta.png"
+      "url": "/taco-fiesta.png",
+      "rating": 2
+    },
+    {
+      "id": "5",
+      "name": "Mama's Kitchen",
+      "description": "American, 4.7 stars",
+      "url": "/mamas-kitchen.png",
+      "rating": 1
+    },
+    {
+      "id": "6",
+      "name": "The Burger Joint",
+      "description": "American, 4.6 stars",
+      "url": "/burger-joint.png",
+      "rating": 1
+    },
+    {
+      "id": "7",
+      "name": "Pasta Express",
+      "description": "American, 4.5 stars",
+      "url": "/pasta-express.png",
+      "rating": 4
+    },
+    {
+      "id": "8",
+      "name": "Taco Fiesta",
+      "description": "American, 4.8 stars",
+      "url": "/taco-fiesta.png",
+      "rating": 5
+    },
+    {
+      "id": "9",
+      "name": "Mama's Kitchen",
+      "description": "American, 4.7 stars",
+      "url": "/mamas-kitchen.png",
+      "rating": 2
+    },
+    {
+      "id": "10",
+      "name": "The Burger Joint",
+      "description": "American, 4.6 stars",
+      "url": "/burger-joint.png",
+      "rating": 5
+    },
+    {
+      "id": "11",
+      "name": "Pasta Express Pasta Express Pasta Express Pasta Express Pasta Express",
+      "description": "American, 4.5 stars",
+      "url": "/pasta-express.png",
+      "rating": 2
+    },
+    {
+      "id": "12",
+      "name": "Taco Fiesta",
+      "description": "American, 4.8 stars American, 4.8 stars American, 4.8 stars American, 4.8 stars American, 4.8 stars American, 4.8 stars",
+      "url": "/taco-fiesta.png",
+      "rating": 4
     }
   ]
 }

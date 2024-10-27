@@ -20,7 +20,7 @@ export const updateRestaurantRating = ({
   id,
   raiting,
 }: UpdateRestaurantRaitingArgs): Promise<Restaurant> =>
-  fetch(`${API_URL}/restaurants/${id}`, {
+  fetch(`${API_URL}/restaurants/${id}/`, {
     method: 'PATCH',
     body: JSON.stringify({ raiting }),
   }).then((res) => res.json())

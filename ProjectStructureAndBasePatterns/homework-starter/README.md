@@ -11,3 +11,12 @@
    ```bash
    npm run dev
    ```
+
+## Быстрый запуск
+
+```bash
+cd ProjectStructureAndBasePatterns/homework-starter;
+npm update;
+npm install;
+npm run dev;
+```

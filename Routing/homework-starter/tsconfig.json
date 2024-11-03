@@ -2,11 +2,20 @@
 	"compilerOptions": {
 		"strict": true,
 		"target": "ES2017",
-		"lib": ["ESNext", "DOM"],
+		"lib": [
+			"ESNext",
+			"DOM"
+		],
 		"module": "CommonJS",
 		"moduleResolution": "node",
 		"esModuleInterop": true,
-		"jsx": "react-jsx"
+		"jsx": "react-jsx",
+		"types": [
+			"jest",
+			"node"
+		]
 	},
-	"include": ["src"]
+	"include": [
+		"src"
+	]
 }

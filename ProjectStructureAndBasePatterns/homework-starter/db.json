@@ -5,14 +5,14 @@
       "name": "Mama's Kitchen",
       "description": "American, 4.7 stars",
       "url": "/mamas-kitchen.png",
-      "rating": 4
+      "rating": 5
     },
     {
       "id": "2",
       "name": "The Burger Joint",
       "description": "American, 4.6 stars",
       "url": "/burger-joint.png",
-      "rating": 3
+      "rating": 4
     },
     {
       "id": "3",

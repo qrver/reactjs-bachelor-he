@@ -4,14 +4,14 @@
 
 ## Модули
 
-| Модуль | Описание | Технологии |
-| --- | --- | --- |
-| **DataDrivenMarkup** | Магазин чудес -- data-driven верстка, рендеринг коллекций по данным | React, Vite, JSX |
-| **DataInApplication** | Личные заметки -- fullstack-приложение с авторизацией, JWT-токенами и CRUD заметок | React, Express, TypeScript, JWT, lowdb, Zod |
-| **LogicInComponents** | Список покупок -- логика в компонентах, кастомные хуки, управление локальным состоянием | React, Vite, JSX |
-| **ProjectStructureAndBasePatterns** | FoodFinder -- структура проекта, работа с API (json-server), TypeScript, SVG-компоненты | React, TypeScript, Vite, json-server |
-| **Routing** | Music App -- маршрутизация с React Router v6, URL-параметры для поиска и фильтрации | React, TypeScript, React Router, Jest |
-| **Testing** | Конструктор пиццы -- тестирование компонентов, unit-тесты утилит, data-testid атрибуты | React, TypeScript, Jest |
+| Модуль                              | Описание                                                                                | Технологии                                  |
+| ----------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------- |
+| **DataDrivenMarkup**                | Магазин чудес -- data-driven верстка, рендеринг коллекций по данным                     | React, Vite, JSX                            |
+| **DataInApplication**               | Личные заметки -- fullstack-приложение с авторизацией, JWT-токенами и CRUD заметок      | React, Express, TypeScript, JWT, lowdb, Zod |
+| **LogicInComponents**               | Список покупок -- логика в компонентах, кастомные хуки, управление локальным состоянием | React, Vite, JSX                            |
+| **ProjectStructureAndBasePatterns** | FoodFinder -- структура проекта, работа с API (json-server), TypeScript, SVG-компоненты | React, TypeScript, Vite, json-server        |
+| **Routing**                         | Music App -- маршрутизация с React Router v6, URL-параметры для поиска и фильтрации     | React, TypeScript, React Router, Jest       |
+| **Testing**                         | Конструктор пиццы -- тестирование компонентов, unit-тесты утилит, data-testid атрибуты  | React, TypeScript, Jest                     |
 
 ## Структура проекта
 
@@ -80,7 +80,6 @@ npm test # запуск тестов
 ```bash
 cd Testing
 npm install
-npm test # запуск тестов
 npm run dev # режим разработки
 ```
 
@@ -105,3 +104,42 @@ npm run dev # режим разработки
 - **LogicInComponents** -- хук `useList` не реализован (учебная заготовка)
 - **DataInApplication** -- аутентификация через localStorage, прямое обращение к `root.render()` (антипаттерн, демонстрирующий эволюцию подходов)
 - **Testing** -- тесты не написаны (учебная заготовка для практики)
+
+## Скриншоты проектов
+
+### DataDrivenMarkup – Магазин чудес
+
+![](files/Pasted%20image%2020260731080745.png)
+
+### DataInApplication – Личные заметки
+![](files/Pasted%20image%2020260731081257.png)
+
+![](files/Pasted%20image%2020260731081540.png)
+
+### LogicInComponents – Список покупок
+![](files/Pasted%20image%2020260731082116.png)
+
+### ProjectStructureAndBasePatterns – FoodFinder
+
+![](files/Pasted%20image%2020260731082546.png)
+
+![](files/Pasted%20image%2020260731082607.png)
+
+![](files/Pasted%20image%2020260731082621.png)
+
+### Routing – Music App
+
+![](files/Pasted%20image%2020260731082851.png)
+
+![](files/Pasted%20image%2020260731082939.png)
+
+![](files/Pasted%20image%2020260731082947.png)
+
+![](files/Pasted%20image%2020260731083004.png)
+
+
+![](files/Pasted%20image%2020260731083252.png)
+
+### Testing – Конструктор пиццы
+
+![](files/Pasted%20image%2020260731083408.png)

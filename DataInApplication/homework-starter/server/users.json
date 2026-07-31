@@ -13,5 +13,10 @@
     "id": "9d984d7c-c2b6-4ff7-b239-153acbbad90b",
     "email": "test@example.com",
     "username": "TestUser1"
+  },
+  "868d8587-8cfc-456e-9f23-0f2121ac815b": {
+    "id": "868d8587-8cfc-456e-9f23-0f2121ac815b",
+    "email": "qrver@icloud.com",
+    "username": "Danila"
   }
 }

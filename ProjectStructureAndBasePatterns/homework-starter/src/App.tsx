@@ -17,7 +17,7 @@ function App() {
 
       <footer>
         <p>Privacy Policy</p>
-        <p className="corporation">2022 Eats</p>
+        <p className="corporation">2024 FoodFinder</p>
         <p>Terms Of Service</p>
       </footer>
     </>

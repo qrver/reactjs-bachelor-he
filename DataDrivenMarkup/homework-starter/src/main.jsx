@@ -1,10 +1,15 @@
+import React from 'react';
 import ReactDOM from 'react-dom/client';
-
-import { products } from './products';
-
 import './main.css';
+
+import ProductPage from './pages/ProductPage';
+import ShoppingList from './components/ShoppingList';
 
 const reactRoot = ReactDOM.createRoot(document.getElementById('root'));
 
-// TODO: Реализовать компонент ProductList
-// reactRoot.render(<ProductList products={products} />);
+reactRoot.render(
+    <>
+        <ProductPage />
+        <ShoppingList />
+    </>
+);

@@ -31,7 +31,7 @@ export function App() {
 				</div>
 
 				<footer className="footer">
-					<a href="https://skillbox.ru/" target="_blank" rel="noopener noreferrer">Skillbox</a>
+					<span>Music App &copy; 2024</span>
 				</footer>
 			</div>
 		</BrowserRouter>

@@ -1,12 +1,14 @@
 import jwt from 'jsonwebtoken';
 import { Request, Response } from 'express';
 
+const JWT_SECRET = process.env.JWT_SECRET || 'dev-secret';
+
 export function createToken(userId: string): string {
   return jwt.sign(
     {
       userId,
     },
-    'secret'
+    JWT_SECRET
   );
 }
 
@@ -14,7 +16,7 @@ export function authorizeToken(token: string): string | undefined {
   let result: jwt.JwtPayload | string;
 
   try {
-    result = jwt.verify(token, 'secret');
+    result = jwt.verify(token, JWT_SECRET);
   } catch (error) {
     return undefined;
   }

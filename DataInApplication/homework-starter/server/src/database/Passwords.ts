@@ -22,6 +22,7 @@ export class Passwords {
   }
 
   private static _hashPassword(password: string): string {
-    return pbkdf2Sync(password, 'salt', 1000, 64, 'sha512').toString(`hex`);
+    const salt = process.env.PASSWORD_SALT || 'dev-salt';
+    return pbkdf2Sync(password, salt, 1000, 64, 'sha512').toString(`hex`);
   }
 }

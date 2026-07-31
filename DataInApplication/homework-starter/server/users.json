@@ -1,17 +1,17 @@
 {
   "4080a8c6-7f64-4a27-8dbd-85e6c7a15f28": {
     "id": "4080a8c6-7f64-4a27-8dbd-85e6c7a15f28",
-    "email": "optimisist@gmail.com",
-    "username": "user"
+    "email": "demo@example.com",
+    "username": "demo"
   },
   "99200d01-c719-4c15-8d15-ad8f588843c6": {
     "id": "99200d01-c719-4c15-8d15-ad8f588843c6",
-    "email": "danila@mail.ru",
-    "username": "Danila Danila"
+    "email": "user@example.com",
+    "username": "Demo User"
   },
   "9d984d7c-c2b6-4ff7-b239-153acbbad90b": {
     "id": "9d984d7c-c2b6-4ff7-b239-153acbbad90b",
-    "email": "TestUser1@mail.ru",
+    "email": "test@example.com",
     "username": "TestUser1"
   }
 }

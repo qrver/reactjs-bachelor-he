@@ -39,6 +39,6 @@ http://localhost:5173/
 
 ```
 username: TestUser1
-email: TestUser1@mail.ru
-password: TestUser1
+email: test@example.com
+password: test
 ```
